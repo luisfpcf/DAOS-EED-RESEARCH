@@ -106,7 +106,7 @@ The matrix presents the article-level classification used in the literature anal
 ### DEE dimensions
 
 | Dimension | Articles |
-| --- | ---: |
+|---|---:|
 | Digital Technologies | 45 |
 | Digital Platforms | 39 |
 | Market | 26 |
@@ -115,11 +115,12 @@ The matrix presents the article-level classification used in the literature anal
 | State/Policy | 9 |
 | Security | 6 |
 | Social Networks | 3 |
+| **Total** | **153** |
 
 ### Organizational outcomes
 
 | Outcome | Articles |
-| --- | ---: |
+|---|---:|
 | Integration | 25 |
 | Process Optimization | 22 |
 | Transparency | 19 |
@@ -128,31 +129,34 @@ The matrix presents the article-level classification used in the literature anal
 | Cost-Benefit | 11 |
 | New Business Model | 9 |
 | Algorithms/Code | 8 |
-| Reliability | 7 |
 | Flexibility | 7 |
 | Education | 6 |
+| Reliability | 5 |
 | Productivity | 4 |
 | Intellectual Property | 4 |
 | Traceability | 4 |
 | Globalization | 3 |
 | Modernization | 3 |
-| Risk Reduction | 3 |
+| Standardization | 2 |
+| Trust | 2 |
 | Engagement | 2 |
 | Resilience | 2 |
-| Standardization | 2 |
 | Competitiveness | 2 |
-| Community Participation | 1 |
+| Risk Reduction | 2 |
 | Predictive Analytics | 1 |
-| Visibility | 1 |
-| Continuous Improvement | 1 |
-| Moderation | 1 |
 | Legitimacy | 1 |
 | New Professions | 1 |
-| Accountability | 1 |
+| Agility | 1 |
+| Community Participation | 1 |
+| Moderation | 1 |
+| Risk Mitigation | 1 |
 | Automation | 1 |
+| Market Positioning | 1 |
+| Growth | 1 |
+| Accountability | 1 |
 | Flexibilization | 1 |
 | Usability | 1 |
-| Market Positioning | 1 |
-| Agility | 1 |
 | Quality | 1 |
-| Growth | 1 |
+| Visibility | 1 |
+| Continuous Improvement | 1 |
+| **Total** | **182** |
